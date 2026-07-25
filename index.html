@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <header>
+            <h1>Student Management System</h1>
+        </header>
+
+
+        <div class="student_details">
+            <div class="stuDetail_head">
+                <h3>Enter Student Details</h3>
+                <button class="crossBtn">&times;</button>
+            </div>
+            <form action="">
+                <div class="d">
+                    <h3>Full name</h3>
+                    <input class="sName" type="text" placeholder="Student Name">
+                </div>
+
+                <div class="d">
+                <h3>Roll number</h3>
+                <input class="sRoll" type="number" placeholder="Enter Roll No. ">
+                </div>
+
+                <div class="d">
+                <h3>Address</h3>
+                <input class="sAddress" type="text" placeholder="Enter Address">
+                </div>
+
+                <div class="d">
+                <h3>Class</h3>
+                <input class="sClass" type="number" placeholder="Enter Class">
+                </div>
+
+                <div class="d">
+                <h3>Date of Birth</h3>
+                <input class="sDob" type="date" placeholder="Enter D.O.B">
+                </div>
+
+                <div class="d">
+                <h3>Phone no.</h3>
+                <input class="sPhone" type="number" placeholder="Enter Phone No. ">
+                </div>
+
+                <div class="btns">
+                    <button class="saveBtn">save</button>
+                    <button class="resetBtn">reset</button>
+                </div>
+
+            </form>
+        </div>
+
+
+
+        <div class="students_data" style="border: 1px solid black; " >
+            <div class="sdata_header">
+                <div class="h_left">
+                    <h2>Students Information</h2>
+                </div>
+                <div class="h_right">
+                    <button class="addStud">Add Student</button>
+                    <input class="searchInput" type="text" placeholder="Search by name or roll">
+                    <svg class="sIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search-icon lucide-search"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+                </div>
+            </div>
+
+            <div class="main_S_Data">
+                <table class="sdata_table" cellspacing ='0'>
+                        
+                        <th> SELECT </th>
+                        <th>STUDENT NAME</th>
+                        <th>ROLL</th>
+                        <th>ADDRESS</th>
+                        <th>CLASS</th>
+                        <th>DATE OF BIRTH</th>
+                        <th>PHONE</th>
+                        <th>ACTION</th>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
